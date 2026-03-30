@@ -1,0 +1,41 @@
+name: TikTok_Style
+version: 1
+canvas:
+  width: 1080
+  height: 1920
+output:
+  video_codec: libx264
+  audio_codec: aac
+  format: mp4
+preview:
+  duration_seconds: 2
+  scale: "540:960"
+defaults:
+  font_file: assets/fonts/Inter-Bold.ttf
+  text_color: "#FFFFFF"
+  watermark_opacity: 0.35
+csv_mapping:
+  source_path: source_video
+  output_name: output_name
+layers:
+  - id: headline
+    type: text
+    text_from: title
+    x: "(w-text_w)/2"
+    y: "h*0.12"
+    start_time: 0
+    end_time: 2
+  - id: logo
+    type: image
+    source_from: logo_png
+    x: "w-overlay_w-40"
+    y: 40
+    start_time: 0
+    end_time: 2
+  - id: watermark
+    type: watermark
+    source_from: watermark_png
+    x: 30
+    y: "h-overlay_h-30"
+    start_time: 0
+    end_time: 2
