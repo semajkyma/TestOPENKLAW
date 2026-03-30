@@ -1,0 +1,7 @@
+{
+  "template_dir": "templates",
+  "render_dir": "renders",
+  "history_file": "renders/history.json",
+  "preview_suffix": "_preview",
+  "full_suffix": "_full"
+}
