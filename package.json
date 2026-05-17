@@ -1,7 +1,7 @@
 {
   "name": "enterprise-omnichannel-saas",
   "version": "1.0.0",
-  "description": "Enterprise Omnichannel Marketing + Loyalty + Personalization + AI Concierge SaaS Blueprint",
+  "description": "Enterprise Omnichannel Marketing + Loyalty + Personalization + AI Concierge SaaS Blueprint UI",
   "main": "src/index.js",
   "scripts": {
     "start": "react-scripts start",
@@ -10,12 +10,12 @@
     "eject": "react-scripts eject"
   },
   "dependencies": {
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0",
-    "react-scripts": "^5.0.0",
     "@mui/material": "^5.0.0",
     "axios": "^0.21.1",
-    "react-router-dom": "^6.0.0"
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "react-scripts": "^5.0.0"
   },
   "devDependencies": {
     "eslint": "^8.0.0",
